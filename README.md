@@ -12,3 +12,8 @@ I tested SVD and K-Means recommendations against a popularity baseline. The simp
 
 ### [NASDAQ volatility](https://github.com/mvgzhan/nasdaq-volatility) · R
 I compared GARCH, a regression tree and a rolling benchmark across 100 five-session windows. The best model depended on the error metric.
+
+## iOS development
+
+### [MovieDB](https://github.com/mvgzhan/moviedb-ios) · Swift, UIKit, Core Data
+I extended a course starter app with cancellable movie search and persistent favourites. The app uses TMDB for movie details, cast and trailers.
